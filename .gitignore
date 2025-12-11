@@ -1,0 +1,17 @@
+# Node modules
+client/node_modules/
+server/node_modules/
+
+# Environment files
+client/.env
+server/.env
+
+# Build output
+client/dist/
+client/.vite/
+
+# Logs
+*.log
+
+# Uploads folder (optional)
+server/uploads/
