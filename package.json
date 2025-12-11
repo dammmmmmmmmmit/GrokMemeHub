@@ -1,0 +1,17 @@
+{
+  "name": "grokmemehub",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build": "cd front && npm ci && npm run build",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1370.0",
+    "bcrypt": "^5.1.0",
+    "jsonwebtoken": "^9.0.0",
+    "mysql2": "^3.3.0",
+    "xss": "^1.0.14",
+    "busboy": "^1.6.0"
+  }
+}
